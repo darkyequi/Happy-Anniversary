@@ -42,7 +42,7 @@
 
   // 3) The video: paste your Google Drive share link here.
   //    In Drive, set Share → General access → "Anyone with the link".
-  const VIDEO_LINK = "PASTE_YOUR_DRIVE_LINK_HERE";
+  const VIDEO_LINK = "https://drive.google.com/file/d/1HTcp9RbFK7GspPK2LYPzF_CjmEQyks9R/view?usp=sharing";
   const VIDEO_ID = (VIDEO_LINK.match(/(?:\/d\/|[?&]id=)([\w-]+)/) || [])[1] || "";
   const VIDEO_TITLE = "One last thing... please watch this";
 

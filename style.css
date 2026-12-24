@@ -305,7 +305,7 @@ body {
   z-index: 3;
   left: 50%;
   top: 47%;
-  width: min(94vw, 560px);
+  width: min(94vw, 960px);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -328,9 +328,8 @@ body {
 }
 
 .player {
-  height: min(60vh, 620px);
-  aspect-ratio: 9 / 16;
-  max-width: 92vw;
+  width: min(100%, 107vh); /* 107vh keeps the height within about 60% of the screen */
+  aspect-ratio: 16 / 9;
   border-radius: 18px;
   overflow: hidden;
   background: #000;
