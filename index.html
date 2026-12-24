@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy Anniversary Adii</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <!-- "I Love You" sits inside the crown at the top of the tree; script.js positions and sizes it -->
+  <div class="overlay" id="overlay">
+    <h1 id="message" aria-live="polite"></h1>
+    <p id="sub"></p>
+  </div>
+
+  <!-- Step 1: your message. Edit the text in the PAGES list at the top of script.js -->
+  <section class="card" id="card" aria-live="polite">
+    <h2 id="card-title"></h2>
+    <p id="card-text"></p>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- Step 2: Treasure Memories (6 photos per page). Edit PHOTOS at the top of script.js -->
+  <section class="gallery" id="gallery" aria-live="polite">
+    <h2 id="gallery-title"></h2>
+    <div class="grid" id="grid"></div>
+    <div class="dots" id="gallery-dots"></div>
+  </section>
+
+  <!-- Step 3: the video -->
+  <section class="video" id="video-panel">
+    <h2 id="video-title"></h2>
+    <div class="player">
+      <iframe
+        id="video-frame"
+        title="Video"
+        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </div>
+    <div class="video-actions">
+      <a id="video-link" target="_blank" rel="noopener noreferrer">Can't see it? Open on YouTube</a>
+      <button id="restart" type="button">&#8634; Start over</button>
+    </div>
+  </section>
+
+  <!-- Small back button (upper left) -->
+  <button class="back" id="back" type="button" aria-label="Back">
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+      <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    <span>Back</span>
+  </button>
+
+  <p class="hint" id="hint">Tap anywhere for next</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
