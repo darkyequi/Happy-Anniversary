@@ -13,8 +13,28 @@
       text: "From the moment you walked into my life, everything became brighter, warmer, and a little more magical.",
     },
     {
+      title: "It's our 1st Anniversary",
+      text: "And it's a liitle bit sad because we can't celeberate it together but i promise i will make it up to once you go back.",
+    },
+    {
+      title: "I Hope You",
+      text: "Always safe and don't forget to eat. I hope you enjoy your vacation there. I miss you.",
+    },
+    {
+      title: "I Hope You",
+      text: "Enjoy this little present.",
+    },
+    {
       title: "Thank You",
       text: "Thank you for every smile, every laugh, and every moment we share. You make ordinary days feel extraordinary.",
+    },
+    {
+      title: "Thank You",
+      text: "Thank you for your understanding, kahit na minsan lang tayo makapag usap at makapag bonding. You always choose to stay with me.",
+    },
+    {
+      title: "Remember",
+      text: "That i always love you forever and ever.",
     },
     {
       title: "Always",
@@ -607,7 +627,7 @@
   // If the browser blocks autoplay, play() fails quietly and the first tap starts it.
   function syncMusic() {
     if (stage === "video") music.pause();
-    else if (music.paused) music.play().catch(() => {});
+    else if (music.paused) music.play().catch(() => { });
   }
   ["click", "touchend", "keydown"].forEach((type) => window.addEventListener(type, syncMusic, true));
 
