@@ -21,10 +21,6 @@
       text: "Always safe and don't forget to eat. I hope you enjoy your vacation there. I miss you.",
     },
     {
-      title: "I Hope You",
-      text: "Enjoy this little present.",
-    },
-    {
       title: "Thank You",
       text: "Thank you for every smile, every laugh, and every moment we share. You make ordinary days feel extraordinary.",
     },
@@ -39,6 +35,10 @@
     {
       title: "Always",
       text: "I promise to keep choosing you today, tomorrow, and for all the days to come. I love you, always. ❤",
+    },
+    {
+      title: "I Hope You",
+      text: "Enjoy this little present.",
     },
   ];
 
