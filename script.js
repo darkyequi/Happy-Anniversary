@@ -837,3 +837,7 @@
   makeSprites();
   start(false);
 })();
+// Scales the Drive player to fit its frame on phones
+new ResizeObserver(([entry]) => {
+  entry.target.style.setProperty("--scale", entry.contentRect.width / 480);
+}).observe(document.querySelector(".player"));
