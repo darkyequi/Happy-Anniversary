@@ -78,7 +78,7 @@ body {
   opacity: 1;
 }
 
-/* ───────── Message card ─────────
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€ Message card â”€â”€â”€â”€â”€â”€â”€â”€â”€
    Phones / tablets: the tree fades away, then the card appears in the middle.
    Laptops / desktops (>= 900px): the tree slides left, the card slides in from the right. */
 .card {
@@ -177,7 +177,7 @@ body {
   }
 }
 
-/* ───────── Treasure Memories (6 photos per page) ───────── */
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€ Treasure Memories (6 photos per page) â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .gallery {
   position: fixed;
   z-index: 3;
@@ -299,7 +299,7 @@ body {
   }
 }
 
-/* ───────── Video ───────── */
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€ Video â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .video {
   position: fixed;
   z-index: 3;
@@ -373,7 +373,7 @@ body {
   background: rgba(255, 77, 121, 0.25);
 }
 
-/* ───────── Back button (upper left) ───────── */
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€ Back button (upper left) â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .back {
   position: fixed;
   z-index: 6;
@@ -393,7 +393,7 @@ body {
   pointer-events: auto;
 }
 
-/* ───────── Hint ───────── */
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€ Hint â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 .hint {
   position: fixed;
   z-index: 4;
@@ -421,5 +421,40 @@ body {
 @keyframes pulse {
   50% {
     opacity: 0.45;
+  }
+}
+
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€ Video on phones â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+@media (max-width: 600px) {
+  .video h2 {
+    font-size: clamp(1.5rem, 7vw, 2.2rem);
+    padding: 0 12px;
+  }
+
+  /* The Drive player gets cut off in very small frames, so it is drawn at
+     480x270 and then scaled down to fit (--scale is set by script.js). */
+  .player {
+    position: relative;
+  }
+
+  .player iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 480px;
+    height: 270px;
+    transform-origin: 0 0;
+    transform: scale(var(--scale, 0.7));
+  }
+}
+
+/* phones held sideways */
+@media (max-height: 500px) {
+  .player {
+    width: min(100%, 90vh);
+  }
+
+  .video h2 {
+    font-size: 1.4rem;
   }
 }
