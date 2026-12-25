@@ -14,7 +14,7 @@
     },
     {
       title: "It's our 1st Anniversary",
-      text: "And it's a liitle bit sad because we can't celeberate it together but i promise i will make it up to once you go back.",
+      text: "And it's a liitle bit sad because we can't celeberate it together but i promise i will make it up to you, once you go back.",
     },
     {
       title: "I Hope You",
